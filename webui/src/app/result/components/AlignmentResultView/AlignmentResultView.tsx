@@ -73,6 +73,10 @@ export const AlignmentResultView: FunctionComponent<AlignmentResultViewProps> = 
     const [loadError, setLoadError] = useState<ResultsUnavailable | null>(null)
     const [loadedAt, setLoadedAt] = useState<Date | undefined>(undefined)
     const [figureDialogVisible, setFigureDialogVisible] = useState<boolean>(false)
+    // Collapsible "Alignment Results" <details> panel at the top of the page.
+    // Local state lets the summary label flip between "Click to expand" and
+    // "Click to collapse" in sync with the panel's open/closed state.
+    const [summaryOpen, setSummaryOpen] = useState<boolean>(false)
 
     // Parse the Clustal alignment once per payload. The sibling panels under
     // the canvas (HotspotPanel + ProteinDomainsPanel) both need {name,sequence}
@@ -318,7 +322,11 @@ export const AlignmentResultView: FunctionComponent<AlignmentResultViewProps> = 
                     }
                 }
                 return (
-                    <details open={false} style={{ marginBottom: '0.75rem' }}>
+                    <details
+                        open={summaryOpen}
+                        onToggle={(e) => setSummaryOpen((e.currentTarget as HTMLDetailsElement).open)}
+                        style={{ marginBottom: '0.75rem' }}
+                    >
                         <summary style={{
                             cursor: 'pointer',
                             padding: '0.75rem 1rem',
@@ -349,7 +357,7 @@ export const AlignmentResultView: FunctionComponent<AlignmentResultViewProps> = 
                                 </span>
                             )}
                             <span style={{ marginLeft: 'auto', fontSize: '0.75rem', color: 'var(--agr-text-muted)' }}>
-                                Click to expand
+                                {summaryOpen ? 'Click to collapse' : 'Click to expand'}
                             </span>
                         </summary>
                         <ResultsSummary
