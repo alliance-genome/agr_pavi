@@ -50,9 +50,9 @@ constructs==10.4.4 \
     --hash=sha256:50e9fa7bddbb09b5fc897b318f6316acccf2392850bbf45abc15438027528890 \
     --hash=sha256:7c160b149aa16360531c55a55eb1aaf973fa1949f35477c6bd4f3d6171d279e5
     # via aws-cdk-lib
-flake8==7.3.0 \
-    --hash=sha256:b9696257b9ce8beb888cdbe31cf885c90d31928fe202be0889a7cdafad32f01e \
-    --hash=sha256:fe044858146b9fc69b551a4b490d69cf960fcb78ad1edcb84e7fbb1b4a8e3872
+flake8==7.5.0 \
+    --hash=sha256:0dab7566341aca0d80aa29b5812bdadf256caa6a63e6068e49ac2649918236a4 \
+    --hash=sha256:637ea1a443a78ed6ee461725cdf71ca93bc5cde0abf25436dbebdc3880b4e078
     # via
     #   flake8-unused-arguments
     #   pavi-shared-aws-infra (pyproject.toml)
