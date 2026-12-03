@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.11.1](https://github.com/alliance-genome/agr_pavi/compare/webui-v0.11.0...webui-v0.11.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **result:** flip summary label between 'Click to expand' and 'Click to collapse' ([126dc4b](https://github.com/alliance-genome/agr_pavi/commit/126dc4b980caa7a3601c923d7b171953bfb0b0c6))
+* **result:** flip summary label between 'Click to expand' and 'Click to collapse' ([76b037c](https://github.com/alliance-genome/agr_pavi/commit/76b037cf67ed44871130d9eacdaba61da91a2a3f))
+
+
+### Reverts
+
+* **result:** restore original ±25 Nightingale initial viewport ([d25d18c](https://github.com/alliance-genome/agr_pavi/commit/d25d18c0ab1dc57c6088e8cefe4c0cb03d1b20e7))
+* **result:** restore original ±25 Nightingale initial viewport ([5dc0e2d](https://github.com/alliance-genome/agr_pavi/commit/5dc0e2dff0312f302846908b3d37707e8347db40))
+
 ## [0.11.0](https://github.com/alliance-genome/agr_pavi/compare/webui-v0.10.0...webui-v0.11.0) (2026-11-23)
 
 
