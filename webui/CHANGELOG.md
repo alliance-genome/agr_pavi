@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/alliance-genome/agr_pavi/compare/webui-v0.11.1...webui-v0.12.0) (2026-12-09)
+
+
+### Features
+
+* **result:** more Alliance linkbacks — variant panel, sequence strip, canvas pins ([43ee24a](https://github.com/alliance-genome/agr_pavi/commit/43ee24a861bcf826b0b9f2eaa12378a2f5f4121b))
+
 ## [0.11.1](https://github.com/alliance-genome/agr_pavi/compare/webui-v0.11.0...webui-v0.11.1) (2026-12-01)
 
 
