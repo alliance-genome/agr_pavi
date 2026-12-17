@@ -42,23 +42,22 @@ jobs:
   verify-alliance-shape:
     name: Verify Alliance API shape (${{ matrix.env.label }})
     runs-on: ubuntu-24.04
-    # `test` is the authoritative signal — that's where we trust a red
-    # status reflects a real catalog / shape regression. `prod` may lag
-    # behind on a partial re-index (e.g. the 2026-06 SCRUM-5973 +
-    # SCRUM-6147 indexer rewrite left curated alleles missing from
-    # /allele-variant-detail until the ES site_index repopulated), so
-    # it's marked soft. Compare both reports when one of them fails.
+    # Prod is the only remaining target: Alliance decommissioned
+    # test.alliancegenome.org on 2026-12 (NXDOMAIN), which turned the
+    # previously-authoritative `test` leg into permanent-red noise.
+    # When Alliance ships a new staging host (ask ctabone for the URL),
+    # add it back as a matrix entry with soft:false so it reclaims the
+    # catalog/shape-regression canary role. Until then the prod leg
+    # alone is our drift signal — flipped to soft:false so a real
+    # shape change on prod actually fails the job.
     continue-on-error: ${{ matrix.env.soft }}
     strategy:
       fail-fast: false
       matrix:
         env:
-          - label: test
-            base_url: https://test.alliancegenome.org
-            soft: false
           - label: prod
             base_url: https://www.alliancegenome.org
-            soft: true
+            soft: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v7
