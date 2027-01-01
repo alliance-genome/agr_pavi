@@ -224,9 +224,9 @@ idna==3.20 \
     --hash=sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44 \
     --hash=sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
     # via requests
-jsonpickle==4.1.4 \
-    --hash=sha256:8adf24cca611809b55ff5ed2ace850e1a3e4370dad5d363df71569b8f46c9645 \
-    --hash=sha256:c46024ba4acd8adb9a8b8485d074e141cbfacafe334c2aa982e5b32efabc2f0e
+jsonpickle==5.0.0 \
+    --hash=sha256:0e864012ed012b4d5b5c72ec54f8aceabe978f2e410046f5cfa7b6d7eaf8551e \
+    --hash=sha256:792063dc3ef20c2b7e121b66b222e3dac3dbdc487085707a559535111cee696a
     # via seq-retrieval (pyproject.toml)
 numpy==2.5.4 \
     --hash=sha256:067374eb538c34c745436365cf7b0112595c1d326f21ce4ff340f61230239fbb \
