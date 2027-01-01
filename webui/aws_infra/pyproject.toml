@@ -25,7 +25,7 @@ amplify = [
 test = [
     "flake8>=7.3,<7.6",
     "flake8-unused-arguments==0.0.*",
-    "mypy>=1.18,<2.5",
+    "mypy>=1.18,<2.6",
     "pytest>=8.4,<9.2"
 ]
 
